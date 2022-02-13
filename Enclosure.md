@@ -1,4 +1,4 @@
-Mechanical enclosure<br>
+# Mechanical enclosure<br>
 
 This enclosure was made for 39mm wide PCB<br>
 
