@@ -1,5 +1,6 @@
 Mechanical enclosure
 
 -Hammond 1455D801 [[https://www.hammfg.com/part/1455D801]]<br>
+![](https://user-images.githubusercontent.com/1461231/153760083-89e656e7-a4cf-4fd2-b9ad-e4c304052ce8.png)
 
 
