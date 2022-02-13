@@ -1,4 +1,6 @@
-Mechanical enclosure
+Mechanical enclosure<br>
+
+This enclosure was made for 38mm wide PCB<br>
 
 -Hammond 1455D801 [[https://www.hammfg.com/part/1455D801]]<br>
 -Hammond 1455D801 pdf [https://www.hammfg.com/files/parts/pdf/1455D801.pdf](https://www.hammfg.com/files/parts/pdf/1455D801.pdf)<br>
